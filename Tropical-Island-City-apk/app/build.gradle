@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.tropicalislandcity.game'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.tropicalislandcity.game'
+        minSdk 29
+        targetSdk 34
+        versionCode 19
+        versionName '1.9'
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
